@@ -1,0 +1,10 @@
+{
+  "name": "Supperwise Dinner Planner",
+  "short_name": "Supperwise",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f5ef",
+  "theme_color": "#203b32",
+  "description": "Plan weekly dinners and build a combined grocery list.",
+  "icons": []
+}
